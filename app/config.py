@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 
 from dotenv import load_dotenv
@@ -14,3 +15,17 @@ CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "1000"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "200"))
 
 TOP_K = int(os.getenv("TOP_K", "4"))
+
+
+UPLOAD_PATH = Path(
+    os.getenv("UPLOAD_PATH", "./data/uploads")
+)
+
+OLLAMA_BASE_URL = os.getenv(
+    "OLLAMA_BASE_URL",
+    "http://localhost:11434"
+)
+
+TEMPERATURE = float(
+    os.getenv("TEMPERATURE", "0.3")
+)
