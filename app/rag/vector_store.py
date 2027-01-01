@@ -1,7 +1,8 @@
 from langchain_chroma import Chroma
 
-from app.rag.embeddings import get_embeddings
 from app.config import CHROMA_PATH, COLLECTION_NAME
+from app.rag.embedding import get_embeddings
+
 
 def get_vector_store() -> Chroma:
 
