@@ -29,3 +29,6 @@ OLLAMA_BASE_URL = os.getenv(
 TEMPERATURE = float(
     os.getenv("TEMPERATURE", "0.3")
 )
+
+# Squared L2 cutoff calibrated for lectures + qwen3-embedding:0.6b.
+MAX_DISTANCE = float(os.getenv("MAX_DISTANCE", "0.97"))
